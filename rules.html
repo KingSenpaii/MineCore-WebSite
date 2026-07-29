@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MineCore Network - Rules</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+
+<!-- Top Navigation -->
+<nav class="top-nav">
+  <div class="nav-wrapper">
+    <div class="nav-logo">
+      <span class="logo-main">MineCore</span>
+      <span class="logo-sub">official website</span>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="index.html"><i class="fas fa-home"></i> <span id="nav-home">الرئيسية</span></a></li>
+      <li><a href="store.html"><i class="fas fa-shopping-cart"></i> <span id="nav-store">المتجر</span></a></li>
+      <li><a href="rules.html" class="active"><i class="fas fa-book"></i> <span id="nav-rules">القوانين</span></a></li>
+      <li><a href="vote.html"><i class="fas fa-poll"></i> <span id="nav-vote">التصويت</span></a></li>
+      <li><a href="status.html"><i class="fas fa-server"></i> <span id="nav-status">حالة السيرفر</span></a></li>
+      <li><a href="https://discord.gg/dw8wyHH57d" target="_blank"><i class="fas fa-headset"></i> <span id="nav-support">الدعم الفني</span></a></li>
+      <li class="lang-selector">
+        <select id="languageSelect" onchange="changeLanguage(this.value)">
+          <option value="ar">العربية</option>
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="tr">Türkçe</option>
+        </select>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<section style="max-width: 900px; text-align: right;">
+  <h2 id="rules-title" style="font-size: 2.8rem; color: #ffd700; margin-bottom: 15px; text-align: center;"><i class="fas fa-book-reader"></i> قوانين شبكة MineCore</h2>
+  <p style="color: #aaa; text-align: center; margin-bottom: 40px; font-size: 1.1rem;">القوانين التنظيمية لضمان بيئة نظيفة عند الافتتاح الرسمي:</p>
+
+  <div style="display: flex; flex-direction: column; gap: 20px;">
+    <!-- Rule 1 -->
+    <div class="hover-card" style="padding: 25px;">
+      <h3 style="color: #ffd700; font-size: 1.3rem; margin-bottom: 8px;"><span style="color: #ffcc00; margin-left: 10px;">01.</span> <span id="rule1-title">احترام اللاعبين والمجتمع</span></h3>
+      <p id="rule1-desc" style="color: #ccc; font-size: 0.95rem; line-height: 1.6; margin: 0;">يُمنع منعاً باتاً التلفظ بألفاظ نابية، أو التنمر، أو العنصرية بأي شكل من الأشكال في الشات العام أو الخاص.</p>
+    </div>
+    <!-- Rule 2 -->
+    <div class="hover-card" style="padding: 25px;">
+      <h3 style="color: #ffd700; font-size: 1.3rem; margin-bottom: 8px;"><span style="color: #ffcc00; margin-left: 10px;">02.</span> <span id="rule2-title">منع استخدام الغش (Anti-Cheat)</span></h3>
+      <p id="rule2-desc" style="color: #ccc; font-size: 0.95rem; line-height: 1.6; margin: 0;">استخدام أي برامج هكر أو مودات مساعدة محظورة يؤدي للحظر النهائي والجذري فوراً.</p>
+    </div>
+    <!-- Rule 3 -->
+    <div class="hover-card" style="padding: 25px;">
+      <h3 style="color: #ffd700; font-size: 1.3rem; margin-bottom: 8px;"><span style="color: #ffcc00; margin-left: 10px;">03.</span> <span id="rule3-title">التعمد في التخريب (Griefing)</span></h3>
+      <p id="rule3-desc" style="color: #ccc; font-size: 0.95rem; line-height: 1.6; margin: 0;">تخريب ممتلكات الآخرين في عوالم البقاء خارج مناطق اللعب المسموحة يعرضك للعقوبة.</p>
+    </div>
+    <!-- Rule 4 -->
+    <div class="hover-card" style="padding: 25px;">
+      <h3 style="color: #ffd700; font-size: 1.3rem; margin-bottom: 8px;"><span style="color: #ffcc00; margin-left: 10px;">04.</span> <span id="rule4-title">تعليمات الإدارة والمشرفين</span></h3>
+      <p id="rule4-desc" style="color: #ccc; font-size: 0.95rem; line-height: 1.6; margin: 0;">يجب اتباع توجيهات طاقم الإدارة والمراقبين بدقة في حل النزاعات.</p>
+    </div>
+    <!-- Rule 5 -->
+    <div class="hover-card" style="padding: 25px;">
+      <h3 style="color: #ffd700; font-size: 1.3rem; margin-bottom: 8px;"><span style="color: #ffcc00; margin-left: 10px;">05.</span> <span id="rule5-title">نظافة المحادثات والإعلانات</span></h3>
+      <p id="rule5-desc" style="color: #ccc; font-size: 0.95rem; line-height: 1.6; margin: 0;">يُمنع نشر روابط خارجية أو إعلانات لسيرفرات أخرى.</p>
+    </div>
+    <!-- Rule 6 -->
+    <div class="hover-card" style="padding: 25px;">
+      <h3 style="color: #ffd700; font-size: 1.3rem; margin-bottom: 8px;"><span style="color: #ffcc00; margin-left: 10px;">06.</span> <span id="rule6-title">العقوبات والمسؤولية</span></h3>
+      <p id="rule6-desc" style="color: #ccc; font-size: 0.95rem; line-height: 1.6; margin: 0;">حسابك هو مسؤوليتك الشخصية بالكامل أمام أي مخالفة.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer with Copyright -->
+<footer style="text-align: center; padding: 30px 20px; color: #888; font-size: 0.9rem; border-top: 1px solid rgba(255,215,0,0.1); margin-top: 60px; background: rgba(10,12,25,0.8);">
+  <p style="margin: 0 0 10px 0; color: #ffd700; font-weight: bold; font-size: 1.1rem;">MineCore Network</p>
+  <p style="margin: 0 0 15px 0;">جميع الحقوق محفوظة © 2026 - MineCore Global. غير مرتبط بـ Mojang أو Microsoft.</p>
+  <div style="display: flex; justify-content: center; gap: 20px;">
+    <a href="index.html" style="color: #aaa; text-decoration: none; transition: 0.3s;" onmouseover="this.style.color='#ffd700'" onmouseout="this.style.color='#aaa'">الرئيسية</a>
+    <a href="store.html" style="color: #aaa; text-decoration: none; transition: 0.3s;" onmouseover="this.style.color='#ffd700'" onmouseout="this.style.color='#aaa'">المتجر</a>
+    <a href="status.html" style="color: #aaa; text-decoration: none; transition: 0.3s;" onmouseover="this.style.color='#ffd700'" onmouseout="this.style.color='#aaa'">حالة السيرفر</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

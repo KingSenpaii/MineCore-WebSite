@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MineCore Network - Vote</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+
+<!-- Top Navigation -->
+<nav class="top-nav">
+  <div class="nav-wrapper">
+    <div class="nav-logo">
+      <span class="logo-main">MineCore</span>
+      <span class="logo-sub">official website</span>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="index.html"><i class="fas fa-home"></i> <span id="nav-home">الرئيسية</span></a></li>
+      <li><a href="store.html"><i class="fas fa-shopping-cart"></i> <span id="nav-store">المتجر</span></a></li>
+      <li><a href="rules.html"><i class="fas fa-book"></i> <span id="nav-rules">القوانين</span></a></li>
+      <li><a href="vote.html" class="active"><i class="fas fa-poll"></i> <span id="nav-vote">التصويت</span></a></li>
+      <li><a href="status.html"><i class="fas fa-server"></i> <span id="nav-status">حالة السيرفر</span></a></li>
+      <li><a href="https://discord.gg/dw8wyHH57d" target="_blank"><i class="fas fa-headset"></i> <span id="nav-support">الدعم الفني</span></a></li>
+      <li class="lang-selector">
+        <select id="languageSelect" onchange="changeLanguage(this.value)">
+          <option value="ar">العربية</option>
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="tr">Türkçe</option>
+        </select>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<section style="text-align: center; max-width: 850px;">
+  <h2 id="vote-title" style="font-size: 2.8rem; color: #ffd700; margin-bottom: 15px;"><i class="fas fa-vote-yea"></i> صفحة التصويت (قيد التفعيل)</h2>
+  <p id="vote-desc" style="font-size: 1.2rem; color: #ccc; margin-bottom: 40px;">ستتم تفعيل روابط ومكافآت التصويت بشكل رسمي تزامناً مع موعد افتتاح الشبكة.</p>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 40px;">
+    <div class="hover-card" style="padding: 25px; text-align: center;">
+      <i class="fas fa-clock" style="font-size: 2rem; color: #ffd700; margin-bottom: 12px;"></i>
+      <h3 style="color: #ffd700; font-size: 1.3rem; margin-bottom: 15px;" id="vote-site1-text">رابط التصويت الأول</h3>
+      <span style="color: #aaa; display: block; font-size: 0.9rem;">يفتح عند الافتتاح</span>
+    </div>
+    <div class="hover-card" style="padding: 25px; text-align: center;">
+      <i class="fas fa-clock" style="font-size: 2rem; color: #ffd700; margin-bottom: 12px;"></i>
+      <h3 style="color: #ffd700; font-size: 1.3rem; margin-bottom: 15px;" id="vote-site2-text">رابط التصويت الثاني</h3>
+      <span style="color: #aaa; display: block; font-size: 0.9rem;">يفتح عند الافتتاح</span>
+    </div>
+  </div>
+</section>
+
+<!-- Footer with Copyright -->
+<footer style="text-align: center; padding: 30px 20px; color: #888; font-size: 0.9rem; border-top: 1px solid rgba(255,215,0,0.1); margin-top: 60px; background: rgba(10,12,25,0.8);">
+  <p style="margin: 0 0 10px 0; color: #ffd700; font-weight: bold; font-size: 1.1rem;">MineCore Network</p>
+  <p style="margin: 0 0 15px 0;">جميع الحقوق محفوظة © 2026 - MineCore Global. غير مرتبط بـ Mojang أو Microsoft.</p>
+  <div style="display: flex; justify-content: center; gap: 20px;">
+    <a href="index.html" style="color: #aaa; text-decoration: none; transition: 0.3s;" onmouseover="this.style.color='#ffd700'" onmouseout="this.style.color='#aaa'">الرئيسية</a>
+    <a href="store.html" style="color: #aaa; text-decoration: none; transition: 0.3s;" onmouseover="this.this.style.color='#ffd700'" onmouseout="this.style.color='#aaa'">المتجر</a>
+    <a href="status.html" style="color: #aaa; text-decoration: none; transition: 0.3s;" onmouseover="this.style.color='#ffd700'" onmouseout="this.style.color='#aaa'">حالة السيرفر</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
